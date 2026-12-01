@@ -1,0 +1,20 @@
+execute;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_003.smt2
+execute;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_002.smt2
+execute;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_001.smt2
+execute;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_008.smt2
+execute;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_004.smt2
+execute;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_006.smt2
+execute;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_010.smt2
+execute;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_005.smt2
+execute;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_009.smt2
+execute;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_007.smt2
+finished;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_003.smt2;0;result: unsat;;0.02
+finished;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_006.smt2;0;result: sat;;0.04
+finished;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_005.smt2;0;result: sat;;0.03
+finished;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_002.smt2;0;result: unsat;;0.04
+finished;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_001.smt2;0;result: unsat;;0.09
+finished;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_008.smt2;0;result: sat;;0.1
+finished;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_009.smt2;0;result: sat;;0.06
+finished;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_010.smt2;0;result: sat;;0.28
+finished;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_004.smt2;0;result: sat;;0.49
+finished;z3-noodler-model-8f609ab-df14224;../formulae/hard-policies/AC_007.smt2;0;result: sat;;24.01
