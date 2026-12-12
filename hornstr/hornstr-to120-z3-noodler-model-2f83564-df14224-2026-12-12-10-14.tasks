@@ -1,0 +1,1104 @@
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_2_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_14.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_2_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_23.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_18.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_trans_14_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_16_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_19.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_24.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_22.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_23.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_14_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_trans_4_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_25.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_13.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_18_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_18.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_19.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_22.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_2_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_bad_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_13.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_24.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_10_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_bad_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_14.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_lstar_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_38_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_13.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_2_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_1_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_bad_2_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_18.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_trans_28_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_22.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_14.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_trans_2_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_trans_12_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_24.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_57_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_14.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_16_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_2_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_26_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_13.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_14_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_18_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_16.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_14.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_24_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_59_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_18_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_1_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_14_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_trans_2_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_18.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_13.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_16_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_1_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_23.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_trans_4_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_trans_10_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_19.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_24.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_lstar_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_bad_2_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_lstar_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_1_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_20.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_16.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_trans_4_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_17_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_16.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_14.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_37_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_21.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_1_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_14.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/power-binary_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_16.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_39_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_17.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/power-binary_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_trans_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_1_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_2_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_17.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/power-binary_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_21.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_17.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_15_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_19_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_trans_6_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_15_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_27.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_15_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_1_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_1_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_17.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_19_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_trans_6_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_17_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_56_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_16.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_27_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_40_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_23_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_2_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_trans_4_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_1_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_20.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_26.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_trans_2_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_21.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_2_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_bad_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_20.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_bad_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_21.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_trans_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_2_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_trans_4_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_17.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_bad_0_2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_trans_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_17_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_1_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_16.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_19_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_init_0_1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_58_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_init_0_4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_25_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_lstar_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_33_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_13.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_0.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_13.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_15_1.smt2
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_2_3.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_12.smt2;0;result: unsat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.02;39552;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.01;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;37120;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_4.smt2;0;result: sat;;0.01;39680;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_6.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_14.smt2;0;result: unsat;;0.02;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_4.smt2;0;result: sat;;0.02;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_4.smt2;0;result: sat;;0.01;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_2.smt2;0;result: sat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_9.smt2;0;result: sat;;0.02;38912;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.0;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_15.smt2;0;result: sat;;0.02;40320;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_4.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_10.smt2;0;result: unsat;;0.02;38912;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_8.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_11.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;38912;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_9.smt2;0;result: sat;;0.01;39936;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_10.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_12.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31104;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_2_0.smt2;0;result: sat;;0.01;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_init_0_1.smt2;0;result: sat;;0.02;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_2.smt2;0;result: unsat;;0.0;33280;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_23.smt2;0;result: sat;;0.02;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_8.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_8.smt2;0;result: sat;;0.02;40192;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.01;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_18.smt2;0;result: unsat;;0.02;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_trans_14_0.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_8.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_16_0.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_2.smt2;0;result: unsat;;0.02;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;38656;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_3.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_5.smt2;0;result: sat;;0.02;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_1.smt2;0;result: sat;;0.02;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_24.smt2;0;result: unsat;;0.02;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_19.smt2;0;result: sat;;0.01;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_12.smt2;0;result: unsat;;0.02;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31360;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_5.smt2;0;result: sat;;0.02;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_7.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.0;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_4.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_0_1.smt2;0;result: unsat;;0.01;38912;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_7.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_6.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_22.smt2;0;result: unsat;;0.02;39680;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_14_0.smt2;0;result: unsat;;0.02;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;39040;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_23.smt2;0;result: unsat;;0.01;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_6.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_5.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_4.smt2;0;result: sat;;0.02;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_25.smt2;0;result: unsat;;0.02;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_trans_4_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_13.smt2;0;result: unsat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_18_0.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_18.smt2;0;result: sat;;0.01;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_4.smt2;0;result: sat;;0.03;38784;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_0.smt2;0;result: sat;;0.01;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_3.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_12.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_3.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_9.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_9.smt2;0;result: sat;;0.01;40192;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.0;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_lstar_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.0;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_19.smt2;0;result: unsat;;0.02;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_22.smt2;0;result: sat;;0.02;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_2_1.smt2;0;result: sat;;0.01;40320;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_bad_1_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.02;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_3.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;31360;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.0;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.02;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_11.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_13.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_24.smt2;0;result: unsat;;0.01;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_8.smt2;0;result: sat;;0.01;40320;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_11.smt2;0;result: unsat;;0.01;38912;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_10.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_10_0.smt2;0;result: unsat;;0.02;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_5.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_bad_0_4.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_8.smt2;0;result: sat;;0.03;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_3.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_lstar_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.02;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_14.smt2;0;result: sat;;0.02;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_5.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_38_0.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_15.smt2;0;result: unsat;;0.02;39296;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_5.smt2;0;result: sat;;0.01;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_5.smt2;0;result: sat;;0.02;39936;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_5.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.02;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_13.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_2_2.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_lstar_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_10.smt2;0;result: unsat;;0.01;39040;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_1_1.smt2;0;result: sat;;0.02;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_bad_2_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_1.smt2;0;result: unsat;;0.02;39552;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_7.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_4.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_18.smt2;0;result: unsat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_5.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_15.smt2;0;result: unsat;;0.02;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_5.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_trans_28_0.smt2;0;result: unsat;;0.0;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_4.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_4.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_7.smt2;0;result: unsat;;0.01;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_3.smt2;0;result: sat;;0.02;38656;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_22.smt2;0;result: unsat;;0.02;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_trans_2_0.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_14.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_7.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_3.smt2;0;result: sat;;0.01;40192;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_trans_12_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_6.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_2.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_lstar_non_incre_equiv_bad_0_0.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.0;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_24.smt2;0;result: unsat;;0.03;39936;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_8.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_7.smt2;0;result: unsat;;0.0;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_6.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_57_0.smt2;0;result: unsat;;0.01;33792;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_6.smt2;0;result: unsat;;0.01;38912;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_16_1.smt2;0;result: unsat;;0.0;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_14.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_2.smt2;0;result: unsat;;0.01;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_2_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_2.smt2;0;result: sat;;0.02;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_12.smt2;0;result: unsat;;0.01;39040;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_26_0.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_8.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_trans_0_0.smt2;0;result: sat;;0.02;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_4.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_bad_0_3.smt2;0;result: sat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_13.smt2;0;result: sat;;0.02;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_2.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.02;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31104;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_1_0.smt2;0;result: unsat;;0.02;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_14_0.smt2;0;result: unsat;;0.0;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_5.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_18_0.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_16.smt2;0;result: unsat;;0.0;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_14.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_6.smt2;0;result: sat;;0.02;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_0_1.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_24_0.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_59_0.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_7.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_15.smt2;0;result: unsat;;0.01;33792;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_18_1.smt2;0;result: unsat;;0.0;33280;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_1_1.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_14_1.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_trans_2_0.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_3.smt2;0;result: sat;;0.0;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_bad_0_2.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_5.smt2;0;result: unsat;;0.0;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_12.smt2;0;result: sat;;0.02;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_18.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_9.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_3.smt2;0;result: sat;;0.01;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_3.smt2;0;result: sat;;0.01;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_3.smt2;0;result: sat;;0.02;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.12;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_13.smt2;0;result: unsat;;0.02;39680;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;38784;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_16_0.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_9.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;39296;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_15.smt2;0;result: unsat;;0.02;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_7.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_6.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_7.smt2;0;result: unsat;;0.02;39168;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_7.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.02;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_3.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38784;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_6.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_2.smt2;0;result: unsat;;0.01;38784;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_15.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_1_2.smt2;0;result: unsat;;0.02;38656;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_23.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.02;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_trans_4_0.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;36992;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_6.smt2;0;result: unsat;;0.01;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_4.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_2.smt2;0;result: sat;;0.02;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_5.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_5.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_trans_10_0.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.01;33280;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_19.smt2;0;result: unsat;;0.02;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_10.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.02;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_24.smt2;0;result: sat;;0.03;41216;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_6.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_5.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_3.smt2;0;result: sat;;0.0;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_8.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_4.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_lstar_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;38656;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_bad_2_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_1.smt2;0;result: unsat;;0.02;39040;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_lstar_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_5.smt2;0;result: unsat;;0.0;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_1_1.smt2;0;result: sat;;0.02;40320;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_20.smt2;0;result: unsat;;0.02;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_16.smt2;0;result: unsat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_11.smt2;0;result: unsat;;0.02;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;38784;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_6.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_5.smt2;0;result: unsat;;0.01;39296;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.02;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_trans_4_0.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_6.smt2;0;result: unsat;;0.0;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_17_0.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_11.smt2;0;result: unsat;;0.02;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_8.smt2;0;result: unsat;;0.01;39040;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_8.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_6.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_5.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_5.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_4.smt2;0;result: sat;;0.01;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.0;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_16.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_14.smt2;0;result: unsat;;0.0;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_37_0.smt2;0;result: unsat;;0.01;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_21.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_1_2.smt2;0;result: unsat;;0.0;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;31104;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_14.smt2;0;result: unsat;;0.02;39040;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.0;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_9.smt2;0;result: unsat;;0.0;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_9.smt2;0;result: sat;;0.02;40320;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_11.smt2;0;result: sat;;0.02;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_6.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.02;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;38656;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/power-binary_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.0;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_10.smt2;0;result: unsat;;0.01;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_0.smt2;0;result: sat;;0.02;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_0.smt2;0;result: sat;;0.01;40448;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_2.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_5.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_9.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_16.smt2;0;result: unsat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_lstar_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_4.smt2;0;result: unsat;;0.01;39040;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_8.smt2;0;result: unsat;;0.01;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_4.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_5.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_5.smt2;0;result: unsat;;0.01;39168;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_39_0.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31232;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_17.smt2;0;result: unsat;;0.02;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/power-binary_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;31104;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_trans_0_1.smt2;0;result: unsat;;0.01;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_3.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_1.smt2;0;result: sat;;0.01;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_1.smt2;0;result: unsat;;0.01;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31360;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_11.smt2;0;result: unsat;;0.02;39680;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_8.smt2;0;result: sat;;0.02;39936;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_10.smt2;0;result: sat;;0.01;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_bad_0_2.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_8.smt2;0;result: unsat;;0.02;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_1_3.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_15.smt2;0;result: unsat;;0.02;38784;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_2_0.smt2;0;result: sat;;0.01;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_15.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_17.smt2;0;result: unsat;;0.01;33280;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_0_2.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_5.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.0;32896;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_9.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_9.smt2;0;result: unsat;;0.01;39552;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_7.smt2;0;result: unsat;;0.01;33152;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_8.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/LR-philo_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_10.smt2;0;result: sat;;0.02;38656;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/power-binary_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;31104;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_6.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;31104;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_lstar_non_incre_equiv_bad_0_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_7.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_7.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;31360;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_6.smt2;0;result: unsat;;0.01;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_4.smt2;0;result: unsat;;0.01;39296;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.02;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_bad_0_2.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_21.smt2;0;result: unsat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_17.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_15_0.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_10.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_1_0.smt2;0;result: sat;;0.01;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_lstar_non_incre_equiv_trans_19_0.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_0.smt2;0;result: sat;;0.02;39936;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_5.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_trans_6_0.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_9.smt2;0;result: unsat;;0.0;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_15_0.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_9.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_2.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_10.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.0;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_12.smt2;0;result: unsat;;0.01;33280;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_27.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_15_0.smt2;0;result: unsat;;0.02;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_9.smt2;0;result: unsat;;0.02;37504;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_1_4.smt2;0;result: unsat;;0.0;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31104;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;31360;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_12.smt2;0;result: unsat;;0.01;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_6.smt2;0;result: sat;;0.02;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_1_1.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_19_0.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_17.smt2;0;result: sat;;0.01;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_trans_6_0.smt2;0;result: unsat;;0.01;33280;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_17_1.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_bad_0_3.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_6.smt2;0;result: sat;;0.02;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_56_0.smt2;0;result: unsat;;0.01;33920;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_16.smt2;0;result: unsat;;0.01;39552;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_0_6.smt2;0;result: unsat;;0.01;39296;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_4.smt2;0;result: sat;;0.01;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_6.smt2;0;result: unsat;;0.02;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_27_0.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_6.smt2;0;result: sat;;0.02;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_40_0.smt2;0;result: unsat;;0.0;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_10.smt2;0;result: unsat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_23_0.smt2;0;result: unsat;;0.02;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_2_1.smt2;0;result: sat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_trans_4_1.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_2.smt2;0;result: unsat;;0.01;39168;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_trans_1_2.smt2;0;result: unsat;;0.02;39040;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_5.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_6.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_20.smt2;0;result: unsat;;0.02;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_2.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_5.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;33152;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_7.smt2;0;result: sat;;0.01;40448;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_10.smt2;0;result: unsat;;0.02;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_init_0_1.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_26.smt2;0;result: unsat;;0.02;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_3.smt2;0;result: unsat;;0.01;38784;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_7.smt2;0;result: sat;;0.02;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.02;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.02;31232;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31360;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_bad_0_2.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_trans_2_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_21.smt2;0;result: sat;;0.02;41088;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_2_2.smt2;0;result: unsat;;0.01;39296;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_bad_0_0.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_3.smt2;0;result: sat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_bad_0_2.smt2;0;result: sat;;0.04;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.0;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;33152;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_bad_0_3.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_20.smt2;0;result: sat;;0.02;41088;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.0;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_10.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_sat_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;31360;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_sat_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_init_0_2.smt2;0;result: sat;;0.01;38528;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_1.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.0;38272;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_2.smt2;0;result: sat;;0.01;40448;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_11.smt2;0;result: unsat;;0.02;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_bad_0_6.smt2;0;result: sat;;0.02;38912;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.0;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can_lstar_non_incre_equiv_bad_0_3.smt2;0;result: unsat;;0.16;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_bad_0_7.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_1_6.smt2;0;result: sat;;0.02;39680;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_bad_1_0.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_bad_0_3.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_trans_0_2.smt2;0;result: unsat;;0.01;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_21.smt2;0;result: unsat;;0.01;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/coffee-can-v2_lstar_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_3.smt2;0;result: unsat;;0.01;39168;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/one_token_pass_sat_non_incre_equiv_init_0_3.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_init_0_2.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_trans_4_0.smt2;0;result: sat;;0.02;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_2_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_sat_non_incre_equiv_trans_1_0.smt2;0;result: unsat;;0.01;39168;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_bad_0_11.smt2;0;result: unsat;;0.01;37760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_init_0_7.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_sat_non_incre_equiv_bad_0_5.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Israeli-Jalfon_sat_non_incre_equiv_bad_0_2.smt2;0;result: sat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_17_0.smt2;0;result: unsat;;0.01;33408;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_7.smt2;0;result: sat;;0.01;40192;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/three_token_pass_sat_non_incre_equiv_trans_0_0.smt2;0;result: unsat;;0.01;39424;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_0_17.smt2;0;result: unsat;;0.01;39808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-ring_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_sat_non_incre_equiv_bad_0_1.smt2;0;result: unsat;;0.01;37248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_init_0_7.smt2;0;result: unsat;;0.01;38144;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/two_token_pass_lstar_non_incre_equiv_bad_1_0.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_19_1.smt2;0;result: unsat;;0.01;33536;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/bakery_lstar_non_incre_equiv_init_0_1.smt2;0;result: unsat;;0.01;37376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/herman-linear_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_lstar_non_incre_equiv_trans_1_16.smt2;0;result: sat;;0.02;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_58_0.smt2;0;result: unsat;;0.02;33792;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_bad_0_7.smt2;0;result: unsat;;0.02;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;31232;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/resource-allocator_sat_non_incre_equiv_init_0_4.smt2;0;result: unsat;;0.01;37888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/dining-cryptographers_sat_non_incre_equiv_trans_25_0.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/mux-array_lstar_non_incre_equiv_init_0_0.smt2;0;result: unsat;;0.01;31488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_trans_33_0.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_init_0_8.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_trans_0_13.smt2;0;result: unsat;;0.01;39168;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/water-jug_sat_non_incre_equiv_init_0_0.smt2;0;result: sat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_init_0_11.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/eqdist_sat_non_incre_equiv_init_0_8.smt2;0;result: unsat;;0.01;38016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/muzzle_sat_non_incre_equiv_bad_0_13.smt2;0;result: unsat;;0.01;33280;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Lehmann-Rabin_sat_non_incre_equiv_trans_15_1.smt2;0;result: unsat;;0.01;33664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250411-hornstr-equiv/Burns_sat_non_incre_equiv_bad_0_3.smt2;0;result: sat;;0.01;38272;
