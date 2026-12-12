@@ -1,0 +1,34 @@
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-9.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-10.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-5.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/lyndon-schuetzenberg-1.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-4.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-8.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-3.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/cloud-service-query-2.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-2.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/cloud-service-query-1.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/lyndon-schuetzenberg-2.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-7.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/parikh.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-6.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/lyndon-schuetzenberg-3.smt2
+execute;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/cyclic-xy.smt2
+finished;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-4.smt2;0;result: unsat;;0.0;23296;
+finished;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-3.smt2;0;result: unsat;;0.0;23552;
+finished;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-10.smt2;0;result: sat;;0.02;24832;
+finished;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-2.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/cloud-service-query-2.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/lyndon-schuetzenberg-2.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/parikh.smt2;0;result: unsat;;0.01;22528;
+finished;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/cloud-service-query-1.smt2;0;result: sat;;0.05;32384;
+finished;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/cyclic-xy.smt2;0;result: unsat;;0.02;23424;
+memout;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/lyndon-schuetzenberg-3.smt2;134;result:;;13.31;7912536;
+memout;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/lyndon-schuetzenberg-1.smt2;3;result:;(error \"out of memory\");20.73;8333656;
+timeout;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-6.smt2;0;;;120;;
+timeout;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-7.smt2;0;;Command terminated by signal 9###real 120.07###user 0.00###sys 0.01###maxrss 6272;120;;
+timeout;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-8.smt2;0;;Command terminated by signal 9###real 120.17###user 0.00###sys 0.01###maxrss 6400;120;;
+timeout;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-5.smt2;0;;Command terminated by signal 9###real 120.17###user 0.00###sys 0.02###maxrss 6400;120;;
+timeout;z3-noodler-model-575ba5e-df14224;../formulae/QF_S/20240318-omark/noodles-unsat-9.smt2;0;;;120;;
