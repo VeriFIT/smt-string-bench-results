@@ -1,0 +1,492 @@
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-74.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-100.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-32.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-23.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-42.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-35.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-24.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-116.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-62.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-19.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-39.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-49.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-58.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-78.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-97.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-28.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-39.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-19.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-81.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-42.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-35.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-23.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-54.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-45.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-120.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-03.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-121.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-13.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-02.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-22.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-55.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-44.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-43.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-34.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-14.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-18.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-80.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-29.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-38.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-79.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-96.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-48.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-59.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-38.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-18.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-63.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-14.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-43.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-34.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-25.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-117.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-101.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-33.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-22.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-75.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-91.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-38.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-29.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-48.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-68.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-87.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-130.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-13.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-44.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-33.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-43.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-25.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-52.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-05.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-14.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-126.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-72.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-25.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-34.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-106.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-110.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-22.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-44.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-33.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-64.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-13.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-48.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-29.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-18.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-09.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-19.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-08.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-28.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-49.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-65.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-111.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-23.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-45.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-32.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-24.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-35.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-107.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-73.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-04.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-15.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-127.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-42.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-24.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-53.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-45.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-32.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-12.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-69.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-86.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-49.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-39.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-28.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-90.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-16.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-124.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-07.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-27.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-50.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-41.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-46.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-31.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-85.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-108.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-93.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-128.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-89.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-66.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-46.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-31.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-112.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-20.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-36.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-104.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-27.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-50.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-70.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-71.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-37.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-105.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-26.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-47.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-30.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-113.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-21.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-88.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-67.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-129.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-92.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-109.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-84.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-47.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-30.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-26.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-51.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-40.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-17.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-125.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-06.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-60.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-17.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-26.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-114.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-40.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-37.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-21.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-102.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-30.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-99.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-76.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-01.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-122.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-47.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-21.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-56.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-40.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-37.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-17.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-83.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-118.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-95.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-94.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-119.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-82.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-16.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-41.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-36.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-50.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-46.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-20.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-57.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-123.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-11.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-98.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-77.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-20.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-103.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-31.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-27.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-115.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-41.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-36.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-61.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-16.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-1.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-8.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-10.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-9.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-5.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-6.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-7.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-4.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-3.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-2.smt2
+execute;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-1.smt2
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-35.smt2;0;result: unsat;;0.17;86636;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-116.smt2;0;result: sat;;0.02;43520;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-23.smt2;0;result: unsat;;0.23;91392;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-74.smt2;0;result: unsat;;0.38;143584;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-100.smt2;0;result: sat;;0.99;116332;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-62.smt2;0;result: unsat;;0.34;148868;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-19.smt2;0;result: unsat;;0.17;84920;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-32.smt2;0;result: sat;;2.83;41344;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-58.smt2;0;result: unsat;;0.28;128288;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-24.smt2;0;result: sat;;4.32;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-15.smt2;0;result: unsat;;4.08;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-42.smt2;0;result: unsat;;4.84;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-39.smt2;0;result: unsat;;3.95;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-97.smt2;0;result: unsat;;0.02;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-49.smt2;0;result: sat;;3.56;41728;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-78.smt2;0;result: unsat;;0.31;143124;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-39.smt2;0;result: unsat;;0.15;88548;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-15.smt2;0;result: unsat;;0.11;79104;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-42.smt2;0;result: unsat;;0.33;146468;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-8.smt2;0;result: unsat;;7.41;45824;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-1.smt2;0;result: sat;;7.43;46592;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-54.smt2;0;result: unsat;;0.39;149860;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-28.smt2;0;result: sat;;3.92;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-120.smt2;0;result: sat;;0.26;99148;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-19.smt2;0;result: unsat;;4.36;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-03.smt2;0;result: unsat;;0.42;194320;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-121.smt2;0;result: sat;;0.25;111488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-35.smt2;0;result: unsat;;6.48;45568;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-81.smt2;0;result: unsat;;5.82;1675248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-55.smt2;0;result: unsat;;0.2;84148;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-02.smt2;0;result: unsat;;1.35;437524;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-12.smt2;0;result: sat;;3.86;40192;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-43.smt2;0;result: unsat;;0.16;91740;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-14.smt2;0;result: unsat;;0.46;149996;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-45.smt2;0;result: sat;;6.03;45440;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-13.smt2;0;result: sat;;5.5;45824;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-5.smt2;0;result: unsat;;2.48;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-34.smt2;0;result: unsat;;4.06;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-18.smt2;0;result: unsat;;3.4;41600;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-44.smt2;0;result: sat;;4.7;45952;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-38.smt2;0;result: unsat;;0.42;147688;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-96.smt2;0;result: unsat;;0.02;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-79.smt2;0;result: unsat;;0.19;84132;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-59.smt2;0;result: unsat;;0.13;84480;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-22.smt2;0;result: unsat;;5.88;45184;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-18.smt2;0;result: unsat;;0.43;146028;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-63.smt2;0;result: unsat;;0.17;92500;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-80.smt2;0;result: unsat;;2.37;378784;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-4.smt2;0;result: unsat;;14.16;46336;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-23.smt2;0;result: unsat;;12.58;45696;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-34.smt2;0;result: unsat;;0.26;132088;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-48.smt2;0;result: sat;;2.22;40448;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-101.smt2;0;result: sat;;0.17;81152;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-117.smt2;0;result: sat;;0.49;114552;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-22.smt2;0;result: unsat;;0.32;153940;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-75.smt2;0;result: unsat;;0.14;84736;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-91.smt2;0;result: unsat;;0.02;41088;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-33.smt2;0;result: sat;;2.07;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-43.smt2;0;result: unsat;;3.66;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-9.smt2;0;result: unsat;;4.32;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-48.smt2;0;result: unsat;;1.7;40448;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-87.smt2;0;result: unsat;;0.14;88964;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-14.smt2;0;result: unsat;;5.82;40448;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-130.smt2;0;result: sat;;0.34;96896;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-29.smt2;0;result: sat;;9.34;45824;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-68.smt2;0;result: unsat;;2.65;390960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-38.smt2;0;result: sat;;6.08;45952;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-44.smt2;0;result: unsat;;2.45;378604;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-38.smt2;0;result: unsat;;10.86;46464;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-25.smt2;0;result: sat;;9.18;45952;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-2.smt2;0;result: unsat;;4.53;41216;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-29.smt2;0;result: unsat;;5.48;1597080;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-126.smt2;0;result: sat;;0.19;76032;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-43.smt2;0;result: sat;;3.55;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-25.smt2;0;result: unsat;;3.73;40448;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-14.smt2;0;result: sat;;3.42;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-106.smt2;0;result: sat;;0.04;44416;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-110.smt2;0;result: sat;;0.57;109328;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-52.smt2;0;result: unsat;;4.22;373056;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-72.smt2;0;result: unsat;;3.4;373276;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-13.smt2;0;result: unsat;;6.76;1683000;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-34.smt2;0;result: sat;;1.93;39936;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-22.smt2;0;result: sat;;2.21;36096;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-33.smt2;0;result: unsat;;10.19;46080;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-64.smt2;0;result: unsat;;4.18;377236;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-05.smt2;0;result: unsat;;8.02;1620940;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-48.smt2;0;result: unsat;;2.22;356548;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-13.smt2;0;result: unsat;;4.93;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-25.smt2;0;result: unsat;;7.16;1659808;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-44.smt2;0;result: unsat;;7.68;46080;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-08.smt2;0;result: unsat;;2.25;366748;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-33.smt2;0;result: unsat;;7.86;1740328;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-29.smt2;0;result: unsat;;5.42;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-7.smt2;0;result: sat;;9.05;45824;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-18.smt2;0;result: sat;;5.83;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-111.smt2;0;result: sat;;0.2;79744;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-19.smt2;0;result: sat;;6.59;45952;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-28.smt2;0;result: unsat;;5.38;45312;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-6.smt2;0;result: sat;;3.82;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-09.smt2;0;result: unsat;;6.23;1728924;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-45.smt2;0;result: unsat;;3.86;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-49.smt2;0;result: unsat;;5.08;1576704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-35.smt2;0;result: sat;;2.69;41216;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-107.smt2;0;result: sat;;0.32;101888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-32.smt2;0;result: unsat;;3.44;353664;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-127.smt2;0;result: sat;;0.34;101760;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-24.smt2;0;result: unsat;;3.45;350716;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-04.smt2;0;result: unsat;;0.88;342824;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-65.smt2;0;result: unsat;;5.38;1642004;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-42.smt2;0;result: sat;;3.28;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-15.smt2;0;result: sat;;6.77;46080;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-24.smt2;0;result: unsat;;6.1;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-53.smt2;0;result: unsat;;4.86;1603004;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-73.smt2;0;result: unsat;;6.22;1668884;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-86.smt2;0;result: unsat;;0.36;131860;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-45.smt2;0;result: unsat;;5.55;1637204;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-32.smt2;0;result: unsat;;5.09;41600;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-12.smt2;0;result: unsat;;2.2;372944;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-90.smt2;0;result: unsat;;0.02;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-23.smt2;0;result: sat;;15.23;46464;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-124.smt2;0;result: sat;;0.0;37632;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-07.smt2;0;result: unsat;;0.2;88188;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-12.smt2;0;result: unsat;;16.34;45952;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-50.smt2;0;result: unsat;;0.46;147732;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-28.smt2;0;result: unsat;;2.18;377696;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-46.smt2;0;result: unsat;;0.32;150160;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-3.smt2;0;result: unsat;;5.29;45440;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-39.smt2;0;result: sat;;3.93;41088;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-16.smt2;0;result: sat;;3.02;41088;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-11.smt2;0;result: unsat;;0.22;86404;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-108.smt2;0;result: sat;;0.38;105064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-93.smt2;0;result: unsat;;0.02;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-128.smt2;0;result: sat;;0.05;52352;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-41.smt2;0;result: sat;;2.13;41344;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-89.smt2;0;result: unsat;;0.02;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-69.smt2;0;result: unsat;;5.43;1697436;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-66.smt2;0;result: unsat;;0.54;153160;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-27.smt2;0;result: unsat;;5.15;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-31.smt2;0;result: unsat;;0.21;81636;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-112.smt2;0;result: sat;;0.82;109488;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-5.smt2;0;result: sat;;4.26;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-46.smt2;0;result: unsat;;4.14;41216;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-104.smt2;0;result: sat;;0.05;49280;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-27.smt2;0;result: unsat;;0.15;91048;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-49.smt2;0;result: unsat;;10.74;45312;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-9.smt2;0;result: sat;;6.98;46464;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-70.smt2;0;result: unsat;;0.28;147492;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-71.smt2;0;result: unsat;;0.13;83200;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-105.smt2;0;result: sat;;0.21;67840;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-20.smt2;0;result: sat;;3.04;41088;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-26.smt2;0;result: unsat;;0.27;136908;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-11.smt2;0;result: unsat;;5.83;45824;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-85.smt2;0;result: unsat;;6.41;1665136;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-31.smt2;0;result: unsat;;8.41;46336;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-30.smt2;0;result: unsat;;0.27;140412;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-113.smt2;0;result: sat;;0.48;101248;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-67.smt2;0;result: unsat;;0.2;86080;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-36.smt2;0;result: sat;;3.47;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-129.smt2;0;result: sat;;0.59;111516;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-92.smt2;0;result: unsat;;0.02;41472;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-109.smt2;0;result: sat;;0.25;89264;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-88.smt2;0;result: unsat;;2.29;375288;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-21.smt2;0;result: sat;;3.38;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-10.smt2;0;result: unsat;;0.46;140984;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-37.smt2;0;result: sat;;5.2;41728;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-84.smt2;0;result: unsat;;2.25;379128;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-47.smt2;0;result: unsat;;4.68;40192;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-47.smt2;0;result: unsat;;0.14;84076;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-51.smt2;0;result: unsat;;0.15;93940;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-50.smt2;0;result: unsat;;7.82;45696;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-4.smt2;0;result: sat;;6.18;45824;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-1.smt2;0;result: unsat;;3.84;41088;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-125.smt2;0;result: sat;;0.27;99376;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-06.smt2;0;result: unsat;;0.31;149496;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-26.smt2;0;result: unsat;;2.99;40320;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-10.smt2;0;result: unsat;;9.06;46336;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-3.smt2;0;result: sat;;3.04;40192;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-114.smt2;0;result: sat;;0.13;75776;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-30.smt2;0;result: unsat;;6.14;46208;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-40.smt2;0;result: sat;;5.9;45696;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-60.smt2;0;result: unsat;;4.04;372820;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-26.smt2;0;result: sat;;2.54;41472;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-102.smt2;0;result: sat;;0.36;97268;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-99.smt2;0;result: unsat;;0.03;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-8.smt2;0;result: sat;;8.61;46720;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-17.smt2;0;result: unsat;;5.64;46080;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-122.smt2;0;result: sat;;0.08;54016;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-01.smt2;0;result: unsat;;0.49;138576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-76.smt2;0;result: unsat;;2.45;377220;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-10.smt2;0;result: sat;;1.89;35840;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-40.smt2;0;result: unsat;;4.9;45440;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-17.smt2;0;result: sat;;9.56;46592;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-30.smt2;0;result: sat;;3.86;41472;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-21.smt2;0;result: unsat;;5.76;1643220;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-40.smt2;0;result: unsat;;2.41;390640;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-83.smt2;0;result: unsat;;0.15;88596;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-47.smt2;0;result: sat;;5.04;41600;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-118.smt2;0;result: sat;;0.11;67968;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-95.smt2;0;result: unsat;;0.02;41344;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-94.smt2;0;result: unsat;;0.02;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-119.smt2;0;result: sat;;0.27;86740;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-82.smt2;0;result: unsat;;0.29;142712;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-56.smt2;0;result: unsat;;3.87;377668;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-37.smt2;0;result: unsat;;7.7;1668444;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-7.smt2;0;result: unsat;;2.9;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-16.smt2;0;result: unsat;;2.86;377924;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-6.smt2;0;result: unsat;;4.4;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-17.smt2;0;result: unsat;;5.39;1617392;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-21.smt2;0;result: unsat;;8.22;46336;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-123.smt2;0;result: sat;;0.26;80128;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-37.smt2;0;result: unsat;;8.67;45440;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-98.smt2;0;result: unsat;;0.02;41216;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-36.smt2;0;result: unsat;;5.03;41088;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-50.smt2;0;result: sat;;4.12;41472;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-103.smt2;0;result: sat;;0.07;58368;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-20.smt2;0;result: unsat;;4.94;45056;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-46.smt2;0;result: sat;;5.3;45056;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-115.smt2;0;result: sat;;0.12;63560;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-11.smt2;0;result: sat;;4.37;40960;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-41.smt2;0;result: unsat;;7.4;1653156;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-31.smt2;0;result: sat;;3.2;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-20.smt2;0;result: unsat;;4.14;377888;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-57.smt2;0;result: unsat;;5.54;1658120;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-27.smt2;0;result: sat;;3.31;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-36.smt2;0;result: unsat;;2.61;358456;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-77.smt2;0;result: unsat;;5.37;1603044;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-16.smt2;0;result: unsat;;3.72;40064;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-2.smt2;0;result: unsat;;3.49;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-sat-2.smt2;0;result: sat;;3.67;40704;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-8.smt2;0;result: unsat;;2.3;41472;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/sub-matching-unsat-41.smt2;0;result: unsat;;6.0;45056;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-10.smt2;0;result: unsat;;2.04;40576;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_S/20250410-matching/wildcard-matching-regex-61.smt2;0;result: unsat;;5.36;1583932;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-9.smt2;0;result: unsat;;3.3;40832;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-4.smt2;0;result: unsat;;6.43;46336;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-5.smt2;0;result: unsat;;6.6;45952;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-6.smt2;0;result: unsat;;4.88;41088;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-7.smt2;0;result: unsat;;3.88;42240;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-3.smt2;0;result: unsat;;10.7;46592;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-1.smt2;0;result: sat;;17.73;208908;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-unsat-1.smt2;0;result: unsat;;8.49;45824;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-4.smt2;0;result: sat;;15.64;223216;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-2.smt2;0;result: sat;;15.98;174844;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-5.smt2;0;result: sat;;19.85;560628;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-3.smt2;0;result: sat;;19.15;215756;
+finished;z3-noodler-model-2f83564-df14224;../formulae/QF_SLIA/20250410-matching/sub-find-sat-6.smt2;0;result: sat;;21.99;807248;
