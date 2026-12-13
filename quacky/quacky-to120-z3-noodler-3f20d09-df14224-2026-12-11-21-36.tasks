@@ -1,0 +1,266 @@
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/gcp/storage_object_admin_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/gcp/compute_os_login_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/gcp/compute_os_admin_login_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/gcp/storage_object_viewer_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/gcp/storage_object_creator_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/azure/storage_data_owner_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/azure/compute_user_login_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/azure/storage_data_contributor_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/azure/compute_admin_login_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/azure/storage_data_reader_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_require_mfa_session_token/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_require_mfa_session_token/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_require_mfa_session_token/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_ebs_volume_owners/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_ebs_volume_owners/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_ebs_volume_owners/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/initial_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/initial_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/fixed_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/initial_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/fixed_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/fixed_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/initial_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/initial_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/fixed_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/initial_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/fixed_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/fixed_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_validate_attach_volume/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_validate_attach_volume/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_validate_attach_volume/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_enforce_project_tagging/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_enforce_project_tagging/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_enforce_project_tagging/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_actions_region_aws-portal/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_actions_region_aws-portal/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_actions_region_aws-portal/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_restrict_to_specific_instance/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_restrict_to_specific_instance/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_restrict_to_specific_instance/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_prevent_running_classic/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_prevent_running_classic/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_prevent_running_classic/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_launch_instance_specific_subnet/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_launch_instance_specific_subnet/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_launch_instance_specific_subnet/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_terminate_instance_ip/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_terminate_instance_ip/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_terminate_instance_ip/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_restrict_access_to_certain_roles/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_restrict_access_to_certain_roles/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_restrict_access_to_certain_roles/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/initial_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/initial_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/fixed_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/initial_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/fixed_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/fixed_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_public_and_principal_specific_permissions/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_public_and_principal_specific_permissions/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_public_and_principal_specific_permissions/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy1_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy2_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy1_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy1_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy2_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy2_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_iam_user_cannot_create_folder_through_console/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_iam_user_cannot_create_folder_through_console/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_iam_user_cannot_create_folder_through_console/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_public_access/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_public_access/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_public_access/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_sos_bucket_policy_problem/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_sos_bucket_policy_problem/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_sos_bucket_policy_problem/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy3_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy3_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy1_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy2_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy1_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy3_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy1_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy2_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy2_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_policy_grant_read_specific_file_type/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_policy_grant_read_specific_file_type/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_policy_grant_read_specific_file_type/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy1_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy2_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy1_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy1_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy2_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy2_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_folder_restrict_by_user/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_folder_restrict_by_user/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_folder_restrict_by_user/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/fix_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/fix_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/policy1_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/fix_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/policy1_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/policy1_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_or_condition/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_or_condition/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_or_condition/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_failing_not_sure_why/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_failing_not_sure_why/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_failing_not_sure_why/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_role_policy_modify_iam_but_not_own_policies/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_role_policy_modify_iam_but_not_own_policies/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_role_policy_modify_iam_but_not_own_policies/policy_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/initial_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/initial_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/fixed_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/initial_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/fixed_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/fixed_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/initial_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/initial_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/fixed_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/initial_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/fixed_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/fixed_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy1_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy2_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy1_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy1_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy2_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy2_resourcetypeconstraints_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_simplest_policy/policy_resourcetypeconstraints_actionencoding_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_simplest_policy/policy_1.smt2
+execute;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_simplest_policy/policy_resourcetypeconstraints_1.smt2
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/gcp/storage_object_creator_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;40192;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/azure/storage_data_owner_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;40320;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/gcp/storage_object_admin_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;39936;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/azure/storage_data_contributor_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;40576;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/gcp/storage_object_viewer_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;40192;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/gcp/compute_os_login_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;40960;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/azure/compute_user_login_resourcetypeconstraints_1.smt2;0;result: sat;;0.03;40832;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_require_mfa_session_token/policy_1.smt2;0;result: sat;;0.01;37632;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/azure/storage_data_reader_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;40832;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_ebs_volume_owners/policy_1.smt2;0;result: sat;;0.0;39552;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/azure/compute_admin_login_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;41472;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_require_mfa_session_token/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.03;43264;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_ebs_volume_owners/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.05;43648;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/initial_1.smt2;0;result: sat;;0.0;39040;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_require_mfa_session_token/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.06;45184;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/initial_resourcetypeconstraints_1.smt2;1;result: (error \"line 78 column 95718: unknown constant $\")###(error \"line 78 column 95719: unexpected character\")###sat;;0.02;40832;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/fixed_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.04;45440;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_ebs_volume_owners/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.06;45184;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/initial_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.05;45184;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/fixed_1.smt2;0;result: sat;;0.01;39296;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/initial_1.smt2;0;result: sat;;0.01;39552;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_limit_ebs_volume_size/fixed_resourcetypeconstraints_1.smt2;1;result: (error \"line 102 column 95718: unknown constant $\")###(error \"line 102 column 95719: unexpected character\")###sat;;0.02;40704;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_validate_attach_volume/policy_1.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/fixed_1.smt2;0;result: sat;;0.01;39552;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/initial_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.04;43520;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/fixed_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.04;43520;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/initial_resourcetypeconstraints_1.smt2;0;result: sat;;0.05;45568;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_validate_attach_volume/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: unsat;;0.03;42496;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_validate_attach_volume/policy_resourcetypeconstraints_1.smt2;0;result: unsat;;0.02;38912;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_allow_some_instances/fixed_resourcetypeconstraints_1.smt2;0;result: sat;;0.08;45056;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_enforce_project_tagging/policy_1.smt2;0;result: sat;;0.01;38144;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_enforce_project_tagging/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.04;44800;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_restrict_to_specific_instance/policy_1.smt2;0;result: sat;;0.01;39296;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_restrict_to_specific_instance/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.03;43520;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_enforce_project_tagging/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.06;46208;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_actions_region_aws-portal/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.06;46720;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_actions_region_aws-portal/policy_1.smt2;0;result: sat;;0.05;42752;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_prevent_running_classic/policy_1.smt2;0;result: sat;;0.01;40192;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_launch_instance_specific_subnet/policy_1.smt2;0;result: sat;;0.01;37376;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_prevent_running_classic/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.05;44032;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_prevent_running_classic/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.04;46208;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_launch_instance_specific_subnet/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.05;44544;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_actions_region_aws-portal/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.15;46848;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_terminate_instance_ip/policy_1.smt2;0;result: sat;;0.01;36992;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_terminate_instance_ip/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.03;41088;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_terminate_instance_ip/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.03;39168;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_restrict_access_to_certain_roles/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41344;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_restrict_access_to_certain_roles/policy_1.smt2;0;result: sat;;0.0;37632;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_restrict_to_specific_instance/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.18;46720;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_restrict_access_to_certain_roles/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;41088;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/initial_1.smt2;0;result: sat;;0.0;38016;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/ec2/exp_single/ec2_launch_instance_specific_subnet/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.12;46848;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/fixed_1.smt2;0;result: sat;;0.01;39296;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/fixed_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;40960;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_public_and_principal_specific_permissions/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41216;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/initial_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41856;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/fixed_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;41600;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_allow_all_except_delete/initial_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;41472;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_public_and_principal_specific_permissions/policy_1.smt2;0;result: sat;;0.01;39424;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy1_resourcetypeconstraints_actionencoding_1.smt2;0;result: unsat;;0.01;35712;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy1_1.smt2;0;result: unsat;;0.01;32256;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy1_resourcetypeconstraints_1.smt2;0;result: unsat;;0.01;33280;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_public_and_principal_specific_permissions/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;42112;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy2_1.smt2;0;result: sat;;0.01;39296;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy2_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;40192;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_remove_permissions_individual_files/policy2_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.03;41472;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_iam_user_cannot_create_folder_through_console/policy_1.smt2;0;result: sat;;0.01;39040;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_iam_user_cannot_create_folder_through_console/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;40832;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_public_access/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41472;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_public_access/policy_1.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_iam_user_cannot_create_folder_through_console/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.03;41856;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_public_access/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;38912;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_sos_bucket_policy_problem/policy_1.smt2;0;result: sat;;0.01;38400;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_sos_bucket_policy_problem/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.04;43392;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy3_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;41344;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_sos_bucket_policy_problem/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;43520;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy1_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41088;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy3_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.01;41344;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy2_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41472;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy1_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;40960;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy1_1.smt2;0;result: sat;;0.0;39424;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy3_1.smt2;0;result: sat;;0.01;40448;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy2_1.smt2;0;result: sat;;0.01;39424;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_provides_programmatic_access/policy2_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;41216;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_policy_grant_read_specific_file_type/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41088;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_policy_grant_read_specific_file_type/policy_1.smt2;0;result: sat;;0.01;36608;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_policy_grant_read_specific_file_type/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;39680;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy2_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;40960;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy1_1.smt2;0;result: sat;;0.01;37760;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy1_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41472;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy2_1.smt2;0;result: sat;;0.01;39424;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy1_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;40832;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_for_lambda_function/policy2_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;40448;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_folder_restrict_by_user/policy_1.smt2;0;result: sat;;0.01;38272;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/fix_1.smt2;0;result: sat;;0.01;39040;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_folder_restrict_by_user/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;42112;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_bucket_folder_restrict_by_user/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;41344;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/fix_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.01;40576;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/policy1_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.03;41856;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/fix_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;40448;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/policy1_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;41216;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_or_condition/policy_1.smt2;0;result: sat;;0.01;39808;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_object_query_permissions/policy1_1.smt2;0;result: sat;;0.0;39424;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_or_condition/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;40320;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_or_condition/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.03;41856;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_failing_not_sure_why/policy_1.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_failing_not_sure_why/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41472;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_role_policy_modify_iam_but_not_own_policies/policy_1.smt2;0;result: sat;;0.0;39424;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_role_policy_modify_iam_but_not_own_policies/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.01;40704;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_role_policy_modify_iam_but_not_own_policies/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;40832;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/s3/exp_single/s3_policy_failing_not_sure_why/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;41216;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/initial_1.smt2;0;result: sat;;0.01;39168;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/initial_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.01;41088;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/fixed_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;40960;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/fixed_1.smt2;0;result: sat;;0.01;39552;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/initial_1.smt2;0;result: sat;;0.01;39552;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/fixed_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;41984;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_policy_allow_adding_deleting_users/initial_resourcetypeconstraints_1.smt2;0;result: sat;;0.03;41344;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/initial_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.01;41344;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/fixed_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41728;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/initial_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;41088;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/fixed_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;41216;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_user_access_to_s3_uploads_fail/fixed_1.smt2;0;result: sat;;0.01;39296;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy1_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.01;40576;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy2_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41728;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy1_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;34432;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy2_1.smt2;0;result: sat;;0.01;37888;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy1_1.smt2;0;result: sat;;0.01;32384;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_simplest_policy/policy_1.smt2;0;result: sat;;0.01;32512;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_simplest_policy/policy_resourcetypeconstraints_actionencoding_1.smt2;0;result: sat;;0.02;41472;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_specify_all_users_in_account_bucket_policy/policy2_resourcetypeconstraints_1.smt2;0;result: sat;;0.01;40832;
+finished;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/iam/exp_single/iam_simplest_policy/policy_resourcetypeconstraints_1.smt2;0;result: sat;;0.02;43136;
+timeout;z3-noodler-3f20d09-df14224;../formulae/quacky/smt-files/gcp/compute_os_admin_login_resourcetypeconstraints_1.smt2;0;;;120;;
