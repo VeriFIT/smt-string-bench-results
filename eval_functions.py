@@ -41,7 +41,7 @@ def load_benches(benches, tools, bench_selection, benchmark_to_group, timeout = 
             assert tool != ""
             input += read_latest_result_file(bench, tool, timeout)
         has_error_bench = "django" in benches or "biopython" in benches or "thefuck" in benches
-        input = pyco_proc.proc_res(io.StringIO(input), Namespace(csv=True,html=False,text=False,tick=False,stats=StatsDestination.OUTPUT_FILE, stats_format=StatsFormat.JSON, ignore_error=has_error_bench))
+        input = pyco_proc.proc_res(io.StringIO(input), Namespace(csv=True,html=False,text=False,tick=False,stats=StatsDestination.OUTPUT_FILE, stats_format=StatsFormat.JSON, ignore_error=has_error_bench, params_num=1))
         df = pd.read_csv(
                 io.StringIO(input),
                 sep=";",
@@ -54,7 +54,7 @@ def load_benches(benches, tools, bench_selection, benchmark_to_group, timeout = 
         for key in df.keys():
             if key.endswith("-stats"):
                 df[key] = df[key] \
-                    .apply(lambda value: value.replace("TO", "{}").replace("ERR", "{}")) \
+                    .apply(lambda value: value.replace("TO", "{}").replace("ERR", "{}").replace("MO", "{}")) \
                     .apply(lambda value: value.replace("###", "").replace("\\", "")) \
                     .apply(json.loads)
 
@@ -429,8 +429,8 @@ def sanity_check(df, tools):
     return df[is_sat & is_unsat]
 
 def get_invalid(df, tool):
-    """Returns dataframe containing rows of df, where df[tool-result] is not a valid result (sat/unsat/unknown/TO/ERR)"""
-    return df[((df[tool+"-result"].str.strip() != 'sat') & (df[tool+"-result"].str.strip() != 'unsat') & (df[tool+"-result"].str.strip() != 'unknown') & (df[tool+"-result"].str.strip() != 'TO') & (df[tool+"-result"].str.strip() != 'ERR'))]
+    """Returns dataframe containing rows of df, where df[tool-result] is not a valid result (sat/unsat/unknown/TO/MO/ERR)"""
+    return df[((df[tool+"-result"].str.strip() != 'sat') & (df[tool+"-result"].str.strip() != 'unsat') & (df[tool+"-result"].str.strip() != 'unknown') & (df[tool+"-result"].str.strip() != 'TO') & (df[tool+"-result"].str.strip() != 'MO') & (df[tool+"-result"].str.strip() != 'ERR'))]
 
 def get_solved(df, tool):
     """Returns dataframe containing rows of df, where df[tool-result] is a result, i.e., either 'sat' or 'unsat'"""
@@ -449,8 +449,12 @@ def get_timeouts(df, tool):
     return df[(df[tool+"-result"].str.strip() == 'TO')]
 
 def get_errors(df, tool):
-    """Returns dataframe containing rows of df, where df[tool-result] is some error or memout, i.e., 'ERR'"""
+    """Returns dataframe containing rows of df, where df[tool-result] is some error, i.e., 'ERR'"""
     return df[(df[tool+"-result"].str.strip() == 'ERR')]
+
+def get_memouts(df, tool):
+    """Returns dataframe containing rows of df, where df[tool-result] is a memout, i.e., 'MO'"""
+    return df[(df[tool+"-result"].str.strip() == 'MO')]
 
 def get_sat(df, tool):
     """Returns dataframe containing rows of df, where df[tool-result] is 'sat'"""
@@ -478,7 +482,7 @@ def simple_table(df, tools, benches, separately=False, times_from_solved=True):
     result = ""
 
     def print_table_from_full_df(df):
-        header = ["tool", "✅", "❌", "time", "avg", "med", "std", "sat", "unsat", "unknown", "TO", "MO+ERR", "other"]
+        header = ["tool", "✅", "❌", "time", "avg", "med", "std", "sat", "unsat", "unknown", "TO", "MO", "ERR", "other"]
         result = ""
         result += f"# of formulae: {len(df)}\n"
         result += "--------------------------------------------------\n"
@@ -495,9 +499,10 @@ def simple_table(df, tools, benches, separately=False, times_from_solved=True):
             std = runtime_col.std()
             unknown = len(get_unknowns(df, tool))
             to = len(get_timeouts(df, tool))
+            mo = len(get_memouts(df, tool))
             err = len(get_errors(df, tool))
             other = len(get_invalid(df, tool))
-            table.append([tool, sat+unsat, unknown+to+err+other, total, avg, median, std, sat, unsat, unknown, to, err, other])
+            table.append([tool, sat+unsat, unknown+to+mo+err+other, total, avg, median, std, sat, unsat, unknown, to, mo, err, other])
         result += tab.tabulate(table, headers='firstrow', floatfmt=".2f") + "\n"
         result += "--------------------------------------------------\n\n"
         return result
