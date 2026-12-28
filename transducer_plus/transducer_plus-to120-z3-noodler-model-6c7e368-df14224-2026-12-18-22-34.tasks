@@ -1,0 +1,182 @@
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-htmlUnescape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlUnescape-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlUnescape-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlUnescape-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/toLower-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/escapeString-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlUnescape-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlEscape-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlEscape-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/trim-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlEscape-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/trim-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlEscape-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/toLower-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlUnescape-htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/trim-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-htmlUnescape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlUnescape-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlUnescape-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlUnescape-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/toLower-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/escapeString-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlUnescape-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlEscape-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlEscape-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/trim-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlEscape-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/trim-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlEscape-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/toLower-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlUnescape-htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/trim-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/addslashes.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/htmlUnescape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-htmlUnescape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-addslashes.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-htmlUnescape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-addslashes.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-addslashes.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-addslashes.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-addslashes.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-htmlUnescape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-escapeString.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-htmlUnescape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-toLower.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-addslashes.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-htmlUnescape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-htmlEscape.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-trim.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-toUpper.smt2
+execute;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-htmlUnescape.smt2
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-htmlEscape.smt2;0;result: unsat;;0.01;21632;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-htmlUnescape.smt2;0;result: sat;;0.12;39296;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlUnescape-toUpper.smt2;0;result: sat;;0.45;82592;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlUnescape-toLower.smt2;0;result: sat;;1.48;94268;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-escapeString.smt2;0;result: sat;;4.3;88856;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlUnescape-escapeString.smt2;0;result: sat;;7.38;431968;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlUnescape-trim.smt2;0;result: sat;;7.81;1614976;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/trim-escapeString.smt2;0;result: sat;;3.6;95872;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-trim.smt2;0;result: sat;;0.12;30336;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/trim-toLower.smt2;0;result: unsat;;4.1;63744;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlEscape-trim.smt2;0;result: sat;;0.17;33024;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/toLower-toUpper.smt2;0;result: sat;;1.6;43520;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlUnescape-htmlEscape.smt2;0;result: sat;;0.38;45312;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/trim-toUpper.smt2;0;result: unsat;;3.52;54892;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-htmlUnescape.smt2;0;result: sat;;0.19;38784;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlUnescape-trim.smt2;0;result: sat;;0.14;42496;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlUnescape-toUpper.smt2;0;result: sat;;0.46;85888;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-toUpper.smt2;0;result: sat;;1.01;74568;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-htmlEscape.smt2;0;result: sat;;0.03;28416;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-escapeString.smt2;0;result: sat;;3.78;71648;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-toLower.smt2;0;result: sat;;1.08;77072;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlUnescape-toLower.smt2;0;result: sat;;0.43;86220;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/toLower-escapeString.smt2;0;result: sat;;1.77;65252;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/escapeString-toUpper.smt2;0;result: sat;;4.42;80108;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlUnescape-escapeString.smt2;0;result: sat;;3.21;415892;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlEscape-toLower.smt2;0;result: sat;;0.52;54656;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlEscape-toUpper.smt2;0;result: sat;;0.59;32768;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/trim-escapeString.smt2;0;result: sat;;2.46;71788;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlEscape-escapeString.smt2;0;result: sat;;2.13;69252;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/addslashes-trim.smt2;0;result: sat;;0.03;28160;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/trim-toLower.smt2;0;result: sat;;0.08;32896;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlEscape-trim.smt2;0;result: sat;;0.04;28928;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/toLower-toUpper.smt2;0;result: sat;;0.94;35840;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/htmlUnescape-htmlEscape.smt2;0;result: sat;;0.11;39168;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Equivalence/trim-toUpper.smt2;0;result: sat;;0.08;32896;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/trim.smt2;0;result: unsat;;0.93;39680;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/addslashes.smt2;0;result: sat;;0.03;28032;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/toLower-escapeString.smt2;0;;;120;;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/escapeString-toUpper.smt2;0;;;120;;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-toLower.smt2;0;;;120;;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/addslashes-toUpper.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/htmlEscape.smt2;0;result: sat;;0.18;29824;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/htmlUnescape.smt2;0;result: sat;;0.15;44800;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-htmlUnescape.smt2;0;result: sat;;0.05;37888;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlEscape-toLower.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-addslashes.smt2;0;result: sat;;0.09;39168;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/escapeString.smt2;0;result: sat;;3.1;89272;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-htmlEscape.smt2;0;result: sat;;3.42;58752;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-trim.smt2;0;result: sat;;0.13;43776;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlEscape-toUpper.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-addslashes.smt2;0;result: sat;;0.83;37120;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-toUpper.smt2;0;result: sat;;0.05;32512;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-htmlEscape.smt2;0;result: sat;;0.03;28288;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-escapeString.smt2;0;result: sat;;1.39;62096;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-addslashes.smt2;0;result: sat;;2.15;46976;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-toLower.smt2;0;result: sat;;0.05;32512;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-trim.smt2;0;result: sat;;7.59;63872;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Commutativity/htmlEscape-escapeString.smt2;0;;;120;;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/toUpper.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-addslashes.smt2;0;result: sat;;0.14;38144;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-escapeString.smt2;0;result: sat;;7.08;131144;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Idempotence/toLower.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-addslashes.smt2;0;result: sat;;0.04;27904;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-toLower.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-toLower.smt2;0;result: sat;;0.48;39296;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-toUpper.smt2;0;result: sat;;0.19;33280;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-htmlUnescape.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-escapeString.smt2;0;result: sat;;2.21;73856;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-toUpper.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/addslashes-trim.smt2;0;result: sat;;0.29;39232;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-htmlUnescape.smt2;0;result: sat;;0.13;46464;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-toLower.smt2;0;result: sat;;0.06;32000;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-addslashes.smt2;0;result: sat;;1.48;62080;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-trim.smt2;0;result: sat;;0.06;29952;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-htmlUnescape.smt2;0;result: sat;;0.07;39040;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-htmlUnescape.smt2;0;result: sat;;4.82;186656;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-htmlEscape.smt2;0;result: sat;;0.2;39936;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlEscape-escapeString.smt2;0;result: sat;;4.2;68980;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-toLower.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-htmlEscape.smt2;0;result: sat;;2.26;82516;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-htmlEscape.smt2;0;result: sat;;0.02;28032;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-escapeString.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/trim-toUpper.smt2;0;result: sat;;0.08;32512;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-toUpper.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-htmlEscape.smt2;0;result: sat;;4.95;71556;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-htmlUnescape.smt2;0;result: sat;;9.61;477588;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toUpper-toLower.smt2;0;;;120;;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-trim.smt2;0;result: sat;;54.78;249936;
+finished;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/escapeString-trim.smt2;0;result: sat;;57.09;349168;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/htmlUnescape-escapeString.smt2;0;;;120;;
+timeout;z3-noodler-model-6c7e368-df14224;../formulae/QF_SLIA/20230331-transducer-plus/Duality/toLower-toUpper.smt2;0;;;120;;
