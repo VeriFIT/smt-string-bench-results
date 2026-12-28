@@ -1,0 +1,900 @@
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-123.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-121.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-128.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-130.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-126.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-135.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-119.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-126.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-124.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-123.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-132.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-130.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-117.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-119.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-118.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-116.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-131.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-133.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-122.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-125.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-134.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-127.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-118.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-134.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-127.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-131.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-120.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-129.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-122.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-120.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-129.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-133.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-122.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-125.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-134.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-118.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-116.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-125.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-127.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-131.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-120.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-129.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-133.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-116.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-117.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-132.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-121.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-128.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-130.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-126.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-124.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-117.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-10.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-119.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-135.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-124.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-123.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-132.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-121.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-11.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-128.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-12.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-118.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-13.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-134.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-127.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-120.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-129.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-131.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-122.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-118.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-12.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-116.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-131.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-122.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-133.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-134.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-125.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-127.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-126.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-124.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-132.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-123.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-130.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-117.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-119.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-13.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-123.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-130.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-121.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-128.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-126.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-135.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-119.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-12.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-13.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-117.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-119.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-12.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-124.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-135.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-132.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-123.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-121.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-128.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-13.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-12.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-117.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-132.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-130.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-121.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-128.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-126.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-124.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-104.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-125.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-115.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-127.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-120.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-129.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-131.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-112.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-133.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-1.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-103.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-116.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-13.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-12.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-0.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-110.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-120.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-108.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-101.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-129.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-122.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-102.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-133.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-134.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-114.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-125.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-106.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-118.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-13.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-111.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-109.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-100.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-113.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-105.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-107.smt2
+execute;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-116.smt2
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-102.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-113.smt2;0;result: unsat;;0.0;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-121.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-123.smt2;0;result: unsat;;0.0;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-128.smt2;0;result: unsat;;0.0;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-11.smt2;0;result: unsat;;0.0;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-126.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-105.smt2;0;result: unsat;;0.0;22016;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-130.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-114.smt2;0;result: unsat;;0.0;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-135.smt2;0;result: unsat;;0.0;23296;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-112.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-103.smt2;0;result: unsat;;0.0;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-10.smt2;0;result: unsat;;0.0;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-119.smt2;0;result: unsat;;0.0;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-106.smt2;0;result: unsat;;0.0;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-104.smt2;0;result: unsat;;0.0;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-110.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-11.smt2;0;result: unsat;;0.17;27904;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-115.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-126.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-107.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-11.smt2;0;result: unsat;;0.01;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-114.smt2;0;result: unsat;;0.0;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-124.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-102.smt2;0;result: unsat;;0.01;23040;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-11.smt2;0;result: unsat;;0.22;28800;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-10.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-123.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-104.smt2;0;result: unsat;;0.91;45312;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-132.smt2;0;result: unsat;;0.0;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-130.smt2;0;result: unsat;;0.01;23296;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-106.smt2;0;result: unsat;;1.68;88840;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-111.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-0.smt2;0;result: unsat;;0.0;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-101.smt2;0;result: unsat;;2.68;91036;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-109.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-0.smt2;0;result: unsat;;0.2;29056;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-100.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-112.smt2;0;result: unsat;;2.74;90296;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-106.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-117.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-115.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-10.smt2;0;result: unsat;;0.0;24192;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-103.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-11.smt2;0;result: unsat;;0.0;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-119.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-1.smt2;0;result: unsat;;0.0;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-10.smt2;0;result: unsat;;1.47;43008;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-110.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-108.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-101.smt2;0;result: unsat;;0.0;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-0.smt2;0;result: unsat;;0.34;29184;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-109.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-100.smt2;0;result: unsat;;0.0;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-118.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-0.smt2;0;result: unsat;;0.0;24192;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-10.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-111.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-102.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-11.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-114.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-116.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-107.smt2;0;result: unsat;;0.0;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-108.smt2;0;result: unsat;;0.0;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-101.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-1.smt2;0;result: unsat;;0.19;28672;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-1.smt2;0;result: unsat;;0.2;29312;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-131.smt2;0;result: unsat;;0.0;23296;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-110.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-1.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-100.smt2;0;result: unsat;;0.82;45312;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-133.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-103.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-113.smt2;0;result: unsat;;0.65;45568;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-11.smt2;0;result: unsat;;0.01;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-122.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-11.smt2;0;result: unsat;;1.97;88308;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-125.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-10.smt2;0;result: unsat;;0.0;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-110.smt2;0;result: unsat;;6.86;164032;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-115.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-134.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-103.smt2;0;result: unsat;;6.78;164172;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-127.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-106.smt2;0;result: unsat;;0.0;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-114.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-105.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-107.smt2;0;result: unsat;;0.0;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-118.smt2;0;result: unsat;;0.0;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-111.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-102.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-113.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-11.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-115.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-134.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-104.smt2;0;result: unsat;;0.0;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-127.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-115.smt2;0;result: unsat;;9.13;305020;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-10.smt2;0;result: unsat;;3.43;92988;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-131.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-101.smt2;0;result: unsat;;10.24;165904;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-120.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-129.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-102.smt2;0;result: unsat;;8.52;165396;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-107.smt2;0;result: unsat;;5.69;164420;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-103.smt2;0;result: unsat;;0.0;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-10.smt2;0;result: unsat;;0.01;23040;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-122.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-112.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-120.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-108.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-10.smt2;0;result: unsat;;2.43;87700;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-101.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-10.smt2;0;result: unsat;;6.81;91892;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-129.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-110.smt2;0;result: unsat;;0.02;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-108.smt2;0;result: unsat;;21.07;271292;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-112.smt2;0;result: unsat;;0.01;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-133.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-114.smt2;0;result: unsat;;15.61;272596;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-10.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-0.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-122.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-0.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-104.smt2;0;result: unsat;;0.0;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-111.smt2;0;result: unsat;;10.56;163968;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-125.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-105.smt2;0;result: unsat;;17.7;272172;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-134.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-111.smt2;0;result: unsat;;11.16;167296;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-106.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-109.smt2;0;result: unsat;;0.01;23296;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-100.smt2;0;result: unsat;;0.02;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-118.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-111.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-113.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-11.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-1.smt2;0;result: unsat;;0.85;45568;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-1.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-105.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-10.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-116.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-107.smt2;0;result: unsat;;0.01;23296;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-115.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-104.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-125.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-127.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-105.smt2;0;result: unsat;;7.54;164460;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-109.smt2;0;result: unsat;;20.45;271296;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-131.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-100.smt2;0;result: unsat;;0.8;45696;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-100.smt2;0;result: unsat;;20.4;271928;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-108.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-120.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-129.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-11.smt2;0;result: unsat;;0.27;28416;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-103.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-11.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-112.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-133.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-114.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-105.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-116.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-109.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-100.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-102.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-113.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-111.smt2;0;result: unsat;;0.8;44928;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-10.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-112.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-11.smt2;0;result: unsat;;0.01;24192;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-103.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-108.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-101.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-117.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-104.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-115.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-113.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-132.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-102.smt2;0;result: unsat;;0.01;22272;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-10.smt2;0;result: unsat;;0.0;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-109.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-121.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-128.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-107.smt2;0;result: unsat;;3.73;90312;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-107.smt2;0;result: unsat;;10.17;164220;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-130.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-113.smt2;0;result: unsat;;12.75;273020;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-10.smt2;0;result: unsat;;3.82;92432;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-101.smt2;0;result: unsat;;2.32;86900;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-126.smt2;0;result: unsat;;0.0;23296;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-105.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-124.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-114.smt2;0;result: unsat;;0.01;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-106.smt2;0;result: unsat;;0.01;23168;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-117.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-104.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-11.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-0.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-112.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-10.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-119.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-110.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-108.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-101.smt2;0;result: unsat;;0.01;24320;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-107.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-0.smt2;0;result: unsat;;0.22;29184;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-106.smt2;0;result: unsat;;1.99;64128;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-135.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-105.smt2;0;result: unsat;;0.01;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-102.smt2;0;result: unsat;;22.81;271324;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-124.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-104.smt2;0;result: unsat;;7.09;164068;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-11.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-109.smt2;0;result: unsat;;13.87;305084;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-1.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-123.smt2;0;result: unsat;;0.01;23296;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-1.smt2;0;result: unsat;;0.0;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-114.smt2;0;result: unsat;;22.45;274064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-113.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-132.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-111.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-121.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-109.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-100.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-11.smt2;0;result: unsat;;0.23;28928;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-128.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-105.smt2;0;result: unsat;;0.01;23168;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-114.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-12.smt2;0;result: unsat;;0.0;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-107.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-1.smt2;0;result: unsat;;0.01;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-1.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-1.smt2;0;result: unsat;;0.19;29312;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-118.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-111.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-13.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-113.smt2;0;result: unsat;;0.0;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-102.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-104.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-115.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-110.smt2;0;result: unsat;;1.83;61056;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-134.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-103.smt2;0;result: unsat;;3.06;90064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-127.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-106.smt2;0;result: unsat;;0.01;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-0.smt2;0;result: unsat;;0.01;24192;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-108.smt2;0;result: unsat;;13.8;304760;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-120.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-129.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-106.smt2;0;result: unsat;;15.08;271804;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-131.smt2;0;result: unsat;;0.02;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-110.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-110.smt2;0;result: unsat;;19.51;271292;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-112.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-105.smt2;0;result: unsat;;8.31;165576;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-103.smt2;0;result: unsat;;0.0;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-122.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-118.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-12.smt2;0;result: unsat;;0.0;24192;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-111.smt2;0;result: unsat;;0.0;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-109.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-100.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-102.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-114.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-107.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-116.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-131.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-112.smt2;0;result: unsat;;13.99;307900;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-110.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-108.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-101.smt2;0;result: unsat;;0.0;22272;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-107.smt2;0;result: unsat;;11.17;272616;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-113.smt2;0;result: unsat;;0.72;46464;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-122.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-133.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-102.smt2;0;result: unsat;;0.39;42624;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-134.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-114.smt2;0;result: unsat;;0.2;28928;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-125.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-127.smt2;0;result: unsat;;0.0;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-106.smt2;0;result: unsat;;0.0;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-126.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-107.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-115.smt2;0;result: unsat;;0.59;45312;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-124.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-104.smt2;0;result: unsat;;0.92;45824;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-115.smt2;0;result: unsat;;21.24;274068;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-132.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-109.smt2;0;result: unsat;;7.74;164320;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-123.smt2;0;result: unsat;;0.01;24192;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-109.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-100.smt2;0;result: unsat;;0.0;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-130.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-103.smt2;0;result: unsat;;1.97;88000;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-111.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-117.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-106.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-115.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-103.smt2;0;result: unsat;;0.0;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-108.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-101.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-119.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-13.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-110.smt2;0;result: unsat;;0.0;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-112.smt2;0;result: unsat;;2.76;89980;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-102.smt2;0;result: unsat;;0.0;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-123.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-113.smt2;0;result: unsat;;0.0;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-111.smt2;0;result: unsat;;18.41;308020;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-130.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-111.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-101.smt2;0;result: unsat;;2.22;90476;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-1.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-121.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-128.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-113.smt2;0;result: unsat;;16.68;165300;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-126.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-107.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-106.smt2;0;result: unsat;;0.54;28672;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-114.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-109.smt2;0;result: unsat;;22.65;272112;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-135.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-105.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-103.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-112.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-0.smt2;0;result: unsat;;0.19;29440;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-119.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-110.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-12.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-0.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-0.smt2;0;result: unsat;;0.0;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-108.smt2;0;result: unsat;;8.56;165328;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-13.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-106.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-115.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-112.smt2;0;result: unsat;;8.17;164200;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-104.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-117.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-106.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-104.smt2;0;result: unsat;;0.0;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-112.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-108.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-101.smt2;0;result: unsat;;0.0;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-119.smt2;0;result: unsat;;0.0;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-12.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-110.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-107.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-124.smt2;0;result: unsat;;0.01;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-135.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-104.smt2;0;result: unsat;;1.98;88580;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-132.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-103.smt2;0;result: unsat;;2.88;91888;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-123.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-121.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-109.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-100.smt2;0;result: unsat;;0.0;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-128.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-111.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-103.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-1.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-112.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-1.smt2;0;result: unsat;;0.01;24192;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-13.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-108.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-101.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-12.smt2;0;result: unsat;;0.0;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-117.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-115.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-104.smt2;0;result: unsat;;0.01;24192;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-0.smt2;0;result: unsat;;0.4;28928;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-100.smt2;0;result: unsat;;25.76;270368;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-102.smt2;0;result: unsat;;0.0;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-113.smt2;0;result: unsat;;0.01;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-0.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-132.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-112.smt2;0;result: unsat;;4.47;165528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-130.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-104.smt2;0;result: unsat;;9.05;164540;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-121.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-128.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-105.smt2;0;result: unsat;;21.05;272344;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-100.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-126.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-110.smt2;0;result: unsat;;12.24;306568;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-114.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-101.smt2;0;result: unsat;;4.76;164576;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-105.smt2;0;result: unsat;;0.01;22528;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-124.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-108.smt2;0;result: unsat;;7.29;165848;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-104.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-125.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-115.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-114.smt2;0;result: unsat;;1.98;63872;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-127.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-103.smt2;0;result: unsat;;9.4;165340;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-120.smt2;0;result: unsat;;0.01;24064;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-129.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-4-5-101.smt2;0;result: unsat;;0.0;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-108.smt2;0;result: unsat;;21.66;274460;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-131.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-111.smt2;0;result: unsat;;0.67;45056;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-112.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-109.smt2;0;result: unsat;;1.15;64256;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-1.smt2;0;result: unsat;;0.01;22656;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-133.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-107.smt2;0;result: unsat;;3.47;90076;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-6-103.smt2;0;result: unsat;;0.01;22912;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-105.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-114.smt2;0;result: unsat;;0.0;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-116.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-13.smt2;0;result: unsat;;0.01;24192;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-109.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-100.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-12.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-1.smt2;0;result: unsat;;0.71;44288;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-0.smt2;0;result: unsat;;0.0;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-113.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-0.smt2;0;result: unsat;;0.01;24192;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-102.smt2;0;result: unsat;;0.0;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-110.smt2;0;result: unsat;;0.0;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-6-120.smt2;0;result: unsat;;0.0;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-5-108.smt2;0;result: unsat;;0.01;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-5-6-101.smt2;0;result: unsat;;0.0;22784;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-129.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-122.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-6-100.smt2;0;result: unsat;;5.25;163536;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-115.smt2;0;result: unsat;;9.43;164352;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-133.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-134.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-115.smt2;0;result: unsat;;20.85;270736;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-125.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-1-3-5-106.smt2;0;result: unsat;;0.01;22400;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-5-118.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-13.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-111.smt2;0;result: unsat;;0.0;23424;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-6-109.smt2;0;result: unsat;;0.0;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-100.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-113.smt2;0;result: unsat;;0.01;23680;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-4-5-105.smt2;0;result: unsat;;0.01;23552;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-3-6-107.smt2;0;result: unsat;;0.01;23936;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/not-contains-1-5-5-116.smt2;0;result: unsat;;0.01;23808;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-105.smt2;0;result: unsat;;2.59;88076;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-4-5-102.smt2;0;result: unsat;;7.83;164428;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-3-5-113.smt2;0;result: unsat;;6.33;164232;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-110.smt2;0;result: unsat;;17.95;271128;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-5-106.smt2;0;result: unsat;;18.3;271900;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-102.smt2;0;result: unsat;;16.58;271060;
+finished;z3-noodler-6c7e368-df14224;../formulae/QF_S/20250411-negated-predicates/diseq-None-5-6-114.smt2;0;result: unsat;;15.95;272048;
